@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ridgewood Trash Cleanup Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Gaegu:wght@400;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- reusable doodles (original drawings: crushed can, bottle cap, bottle) -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="rat" viewBox="0 0 220 240">
+        <g
+          stroke="#1c1a14"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M150 205 C190 210 214 190 206 160 C200 140 178 150 186 166"
+            fill="none"
+          />
+          <path
+            d="M70 215 C55 170 62 120 92 98 C120 78 158 92 166 132 C174 172 160 210 130 220 C110 226 86 226 70 215 Z"
+            fill="#f6f1e4"
+          />
+          <path
+            d="M90 104 C80 80 82 58 96 44 C106 30 128 26 142 34 L176 48 C184 52 182 62 172 64 L150 72 C140 92 120 104 90 104 Z"
+            fill="#f6f1e4"
+          />
+          <ellipse cx="106" cy="38" rx="17" ry="20" fill="#f6b8cf" />
+          <circle cx="140" cy="48" r="4.5" fill="#1c1a14" />
+          <circle cx="178" cy="55" r="4" fill="#1c1a14" />
+          <path
+            d="M168 60 L200 54 M168 64 L202 68 M166 66 L194 80"
+            fill="none"
+            stroke-width="2"
+          />
+          <path
+            d="M112 140 C122 150 132 152 140 146 M96 214 l-6 10 M126 222 l2 10"
+            fill="none"
+            stroke-width="3"
+          />
+          <path d="M150 120 C162 112 170 118 168 128" fill="none" />
+        </g>
+      </symbol>
+      <symbol id="can" viewBox="0 0 40 40">
+        <path
+          d="M12 6 L28 5 L29 13 L25 19 L30 26 L28 35 L12 35 L10 27 L15 20 L11 13 Z"
+          fill="#f6f1e4"
+          stroke="#1c1a14"
+          stroke-width="2.4"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M12 10 L28 9 M14 31 L27 31"
+          stroke="#1c1a14"
+          stroke-width="1.8"
+        />
+      </symbol>
+      <symbol id="cap" viewBox="0 0 40 40">
+        <path
+          d="M20 4 l4 4 5-2 1 5 5 1-2 5 4 4-4 3 2 5-5 1-1 5-5-2-4 4-4-4-5 2-1-5-5-1 2-5-4-3 4-4-2-5 5-1 1-5 5 2z"
+          fill="#1c1a14"
+        />
+        <circle cx="20" cy="20" r="7.5" fill="#f6f1e4" />
+      </symbol>
+      <symbol id="bottle" viewBox="0 0 40 40">
+        <path
+          d="M17 3 h6 v7 c4 3 6 6 6 11 v15 h-18 v-15 c0-5 2-8 6-11z"
+          fill="#f6f1e4"
+          stroke="#1c1a14"
+          stroke-width="2.4"
+          stroke-linejoin="round"
+        />
+        <path d="M14 22 h12 v8 h-12z" fill="#1c1a14" />
+      </symbol>
+    </svg>
+
+    <nav>
+      <a class="brand" href="#top"
+        ><img src="img/logo.jpg" alt="RWTCC logo" />RWTCC</a
+      >
+      <ul>
+        <li><a href="#photos">photos</a></li>
+        <li><a href="#pickers">crew</a></li>
+        <li><a href="#calendar">calendar</a></li>
+        <li><a href="#route">route</a></li>
+        <li><a href="#newsletter">newsletter</a></li>
+      </ul>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero" id="top">
+      <svg class="sky-clouds" aria-hidden="true" preserveAspectRatio="none">
+        <filter id="heroClouds" x="0" y="0" width="100%" height="100%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency=".004 .009"
+            numOctaves="5"
+            seed="21"
+          />
+          <feColorMatrix
+            values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.4 1.25"
+          />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#heroClouds)" />
+      </svg>
+      <svg
+        class="frame"
+        viewBox="0 0 1000 1000"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M6 9 C200 4 420 12 640 6 S900 10 994 7 M993 4 C997 220 990 470 996 700 S991 920 995 996 M997 993 C760 997 520 990 300 995 S90 991 4 994 M7 997 C3 760 10 520 5 300 S9 80 4 3"
+        />
+        <path
+          d="M14 18 C300 15 600 22 985 16 M986 14 C984 400 990 700 986 985 M988 986 C600 990 300 983 12 987 M14 990 C17 600 11 300 15 12"
+          opacity=".55"
+        />
+      </svg>
+
+      <div class="orb-wrap">
+        <!-- circle filled with a cloudy sky -->
+        <svg class="orb" viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <radialGradient id="sky" cx=".42" cy=".3" r=".8">
+              <stop offset="0" stop-color="#a9cdf4" />
+              <stop offset=".45" stop-color="#6f9fdc" />
+              <stop offset=".8" stop-color="#3a62a4" />
+              <stop offset="1" stop-color="#22396b" />
+            </radialGradient>
+            <filter id="clouds" x="0" y="0" width="100%" height="100%">
+              <feTurbulence
+                type="fractalNoise"
+                baseFrequency=".011 .019"
+                numOctaves="5"
+                seed="11"
+              />
+              <feColorMatrix
+                values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.6 1.5"
+              />
+              <feGaussianBlur stdDeviation="1" />
+            </filter>
+            <filter id="cloudShade" x="0" y="0" width="100%" height="100%">
+              <feTurbulence
+                type="fractalNoise"
+                baseFrequency=".013 .022"
+                numOctaves="4"
+                seed="4"
+              />
+              <feColorMatrix
+                values="0 0 0 0 .09  0 0 0 0 .15  0 0 0 0 .3  0 0 0 -3 1.3"
+              />
+            </filter>
+            <clipPath id="circ"><circle cx="200" cy="200" r="198" /></clipPath>
+          </defs>
+          <g clip-path="url(#circ)">
+            <rect width="400" height="400" fill="url(#sky)" />
+            <rect
+              width="400"
+              height="400"
+              filter="url(#cloudShade)"
+              opacity=".5"
+            />
+            <rect width="400" height="400" filter="url(#clouds)" />
+          </g>
+          <circle
+            cx="200"
+            cy="200"
+            r="198"
+            fill="none"
+            stroke="#14213f"
+            stroke-width="4"
+          />
+        </svg>
+
+        <div class="bubble">
+          <h1>
+            <span>Ridgewood</span><span class="c2">Trash</span
+            ><span class="c3">Cleanup</span><span>Club</span>
+          </h1>
+        </div>
+
+        <!-- original rat mascot doodle -->
+        <svg class="rat" viewBox="0 0 220 240" aria-hidden="true">
+          <use href="#rat" />
+        </svg>
+      </div>
+
+      <p class="tag">
+        monthly meetups to pick up trash around our beautiful neighborhood 🐀🎀
+      </p>
+
+      <div class="next">
+        <span class="pill">NEXT MEETUP</span>
+        <b>Sat, Nov 14 · 12:00 PM</b>
+        <span>Meet at Mr. Nancy's — supplies provided</span>
+      </div>
+
+      <div class="hills" aria-hidden="true">
+        <svg class="land" viewBox="0 0 1200 190" preserveAspectRatio="none">
+          <path
+            d="M0 70 C150 30 300 40 420 66 S700 110 860 62 S1100 20 1200 52 V190 H0Z"
+            fill="#a9c3a4"
+          />
+          <path
+            d="M0 110 C120 80 260 76 380 100 S640 140 800 104 S1060 70 1200 96 V190 H0Z"
+            fill="#8aab5c"
+          />
+          <path
+            d="M0 150 C180 118 360 126 520 140 S860 160 1000 132 S1150 120 1200 128 V190 H0Z"
+            fill="#3f6b3a"
+          />
+          <path
+            d="M0 70 C150 30 300 40 420 66 S700 110 860 62 S1100 20 1200 52"
+            fill="none"
+            stroke="#1c1a14"
+            stroke-width="2"
+            vector-effect="non-scaling-stroke"
+            opacity=".5"
+          />
+          <path
+            d="M0 110 C120 80 260 76 380 100 S640 140 800 104 S1060 70 1200 96"
+            fill="none"
+            stroke="#1c1a14"
+            stroke-width="2"
+            vector-effect="non-scaling-stroke"
+            opacity=".6"
+          />
+          <path
+            d="M0 150 C180 118 360 126 520 140 S860 160 1000 132 S1150 120 1200 128"
+            fill="none"
+            stroke="#1c1a14"
+            stroke-width="2.5"
+            vector-effect="non-scaling-stroke"
+          />
+        </svg>
+        <!-- a raindrop from the clouds landing in a little pond -->
+        <svg class="pond" viewBox="0 0 520 130">
+          <ellipse
+            cx="260"
+            cy="100"
+            rx="230"
+            ry="24"
+            fill="#7fb0ea"
+            stroke="#1c1a14"
+            stroke-width="2"
+          />
+          <g fill="none" stroke="#1c1a14">
+            <ellipse cx="260" cy="100" rx="30" ry="4.5" stroke-width="1.8" />
+            <ellipse
+              cx="260"
+              cy="100"
+              rx="68"
+              ry="8"
+              stroke-width="1.5"
+              opacity=".8"
+            />
+            <ellipse
+              cx="260"
+              cy="100"
+              rx="112"
+              ry="12"
+              stroke-width="1.4"
+              opacity=".6"
+            />
+            <ellipse
+              cx="260"
+              cy="100"
+              rx="160"
+              ry="16"
+              stroke-width="1.2"
+              opacity=".4"
+            />
+            <ellipse
+              cx="260"
+              cy="100"
+              rx="205"
+              ry="20"
+              stroke-width="1"
+              opacity=".25"
+            />
+          </g>
+          <path
+            d="M260 22 C249 44 245 60 260 69 C275 60 271 44 260 22 Z"
+            fill="#8ec0f5"
+            stroke="#1c1a14"
+            stroke-width="2"
+          />
+        </svg>
+      </div>
+    </header>
+
+    <!-- ================= STATS ================= -->
+    <!-- Edit the data-target numbers to update the counters -->
+    <section class="stats" aria-label="Club stats">
+      <div class="stat-grid">
+        <div class="stat">
+          <svg aria-hidden="true"><use href="#bottle" /></svg>
+          <div class="num" data-target="32">32</div>
+          <div class="unit">bags of trash<br />collected</div>
+          <div class="sub">and properly tossed</div>
+        </div>
+        <div class="stat">
+          <svg aria-hidden="true"><use href="#can" /></svg>
+          <div class="num" data-target="150" data-suffix=" lb">150 lb</div>
+          <div class="unit">pounds hauled<br />off our streets</div>
+          <div class="sub">weighed-ish, honest estimate</div>
+        </div>
+        <div class="stat">
+          <svg aria-hidden="true"><use href="#cap" /></svg>
+          <div class="num" data-target="3">3</div>
+          <div class="unit">cleanups<br />so far</div>
+          <div class="sub">since October 2026</div>
+        </div>
+      </div>
+      <p class="stats-note">every bag counts. gloves, grabbers + bags on us.</p>
+    </section>
+
+    <!-- ================= PHOTOS ================= -->
+    <section class="block" id="photos">
+      <div class="inner">
+        <div class="head">
+          <h2><span class="scribble-u">The Crew</span><br />In Action</h2>
+          <p>
+            proof that picking up trash with your neighbors is actually fun.
+          </p>
+        </div>
+        <div class="photos">
+          <figure class="polaroid">
+            <img
+              src="img/cleanup-mr-nancys.jpg"
+              alt="Volunteers with gloves and trash bags outside Mr. Nancy's"
+            />
+            <figcaption>gearing up outside Mr. Nancy's</figcaption>
+          </figure>
+          <figure class="polaroid">
+            <img
+              src="img/cleanup-crew.jpg"
+              alt="Cleanup crew with grabbers and full bags on a Ridgewood corner"
+            />
+            <figcaption>grabbers out, bags full</figcaption>
+          </figure>
+          <figure class="polaroid">
+            <img src="img/flyer-oct.jpg" alt="October 10 cleanup flyer" />
+            <figcaption>october meetup flyer</figcaption>
+          </figure>
+          <figure class="polaroid">
+            <img src="img/flyer-nov.jpg" alt="November 14 cleanup flyer" />
+            <figcaption>november meetup flyer</figcaption>
+          </figure>
+        </div>
+        <a class="ig" href="https://www.instagram.com/ridgewoodtrashcleanup/"
+          >More on IG → @ridgewoodtrashcleanup</a
+        >
+      </div>
+    </section>
+
+    <!-- ================= MEET OUR TRASH PICKERS ================= -->
+    <!-- Copy an <article class="picker"> block to add someone. To use a photo, replace the initials with <img src="img/pickers/name.jpg" alt="Name"> -->
+    <section class="block" id="pickers">
+      <div class="inner">
+        <div class="head">
+          <h2>Meet Our<br /><span class="scribble-u">Trash Pickers</span></h2>
+          <p>the neighbors behind the gloves. say hi at the next cleanup.</p>
+        </div>
+        <div class="pickers">
+          <article class="picker">
+            <div class="avatar a1">
+              AB<!-- swap for: <img src="img/pickers/picker-1.jpg" alt="Picker Name"> -->
+            </div>
+            <div>
+              <h3>Picker Name</h3>
+              <p>"one short line about why they pick up trash."</p>
+              <div class="fav">best find: placeholder</div>
+            </div>
+          </article>
+          <article class="picker">
+            <div class="avatar a2">
+              CD<!-- swap for: <img src="img/pickers/picker-2.jpg" alt="Picker Name"> -->
+            </div>
+            <div>
+              <h3>Picker Name</h3>
+              <p>"one short line about why they pick up trash."</p>
+              <div class="fav">best find: placeholder</div>
+            </div>
+          </article>
+          <article class="picker">
+            <div class="avatar a3">
+              EF<!-- swap for: <img src="img/pickers/picker-3.jpg" alt="Picker Name"> -->
+            </div>
+            <div>
+              <h3>Picker Name</h3>
+              <p>"one short line about why they pick up trash."</p>
+              <div class="fav">best find: placeholder</div>
+            </div>
+          </article>
+          <article class="picker">
+            <div class="avatar a4">
+              GH<!-- swap for: <img src="img/pickers/picker-4.jpg" alt="Picker Name"> -->
+            </div>
+            <div>
+              <h3>Picker Name</h3>
+              <p>"one short line about why they pick up trash."</p>
+              <div class="fav">best find: placeholder</div>
+            </div>
+          </article>
+          <article class="picker">
+            <div class="avatar a5">
+              IJ<!-- swap for: <img src="img/pickers/picker-5.jpg" alt="Picker Name"> -->
+            </div>
+            <div>
+              <h3>Picker Name</h3>
+              <p>"one short line about why they pick up trash."</p>
+              <div class="fav">best find: placeholder</div>
+            </div>
+          </article>
+          <a
+            class="picker join-card"
+            href="#newsletter"
+            style="text-decoration: none"
+          >
+            <div class="avatar">+</div>
+            <div>
+              <h3>You?</h3>
+              <p>show up to one cleanup and you're on the crew.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CALENDAR ================= -->
+    <section class="block" id="calendar">
+      <div class="inner">
+        <div class="head">
+          <h2>Cleanup<br /><span class="scribble-u">Calendar</span></h2>
+          <p>
+            once a month, saturday at noon. just show up — we'll hand you a bag.
+          </p>
+        </div>
+        <div class="cal-wrap">
+          <div class="cal">
+            <div class="cal-top">
+              <h3>November 2026</h3>
+              <span>✶ 1 cleanup</span>
+            </div>
+            <div class="grid">
+              <div class="dow">Sun</div>
+              <div class="dow">Mon</div>
+              <div class="dow">Tue</div>
+              <div class="dow">Wed</div>
+              <div class="dow">Thu</div>
+              <div class="dow">Fri</div>
+              <div class="dow">Sat</div>
+              <div class="past">1</div>
+              <div class="past">2</div>
+              <div class="past">3</div>
+              <div class="past">4</div>
+              <div class="past">5</div>
+              <div class="past">6</div>
+              <div class="past">7</div>
+              <div class="past">8</div>
+              <div class="past">9</div>
+              <div class="past">10</div>
+              <div class="past">11</div>
+              <div class="past">12</div>
+              <div class="past">13</div>
+              <div class="event">14<small>12pm!</small></div>
+              <div>15</div>
+              <div>16</div>
+              <div>17</div>
+              <div>18</div>
+              <div>19</div>
+              <div>20</div>
+              <div>21</div>
+              <div>22</div>
+              <div>23</div>
+              <div>24</div>
+              <div>25</div>
+              <div>26</div>
+              <div>27</div>
+              <div>28</div>
+              <div>29</div>
+              <div>30</div>
+              <div class="off">1</div>
+              <div class="off">2</div>
+              <div class="off">3</div>
+              <div class="off">4</div>
+              <div class="off">5</div>
+            </div>
+          </div>
+
+          <div>
+            <ul class="upcoming">
+              <li class="today">
+                <div class="d">14<small>NOV</small></div>
+                <div>
+                  <h4>November cleanup</h4>
+                  <p>Sat · 12:00 PM · meet at Mr. Nancy's</p>
+                </div>
+              </li>
+              <li class="tba">
+                <div class="d">??<small>DEC</small></div>
+                <div>
+                  <h4>December cleanup</h4>
+                  <p>Date TBA — watch our Instagram</p>
+                </div>
+              </li>
+              <li>
+                <div class="d">10<small>OCT</small></div>
+                <div>
+                  <h4>October cleanup ✓</h4>
+                  <p>Met at Other People's Clothes, 885 Woodward Ave</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ROUTE MAP ================= -->
+    <section class="block" id="route">
+      <div class="inner">
+        <div class="head">
+          <h2>This Month's<br />Trash Route</h2>
+          <p>
+            a loop around the neighborhood, starting and ending at the meetup
+            spot.
+          </p>
+        </div>
+        <div class="map-wrap">
+          <div class="map">
+            <!-- hand-drawn sketch map: edit labels/route path to match the real plan -->
+            <svg
+              viewBox="0 0 600 460"
+              role="img"
+              aria-label="Sketch map of the November cleanup route"
+            >
+              <defs>
+                <pattern
+                  id="hatch"
+                  width="8"
+                  height="8"
+                  patternUnits="userSpaceOnUse"
+                  patternTransform="rotate(45)"
+                >
+                  <line
+                    x1="0"
+                    y1="0"
+                    x2="0"
+                    y2="8"
+                    stroke="#dce9f5"
+                    stroke-width="4"
+                  />
+                </pattern>
+              </defs>
+              <rect width="600" height="460" fill="#f6f1e4" />
+              <!-- blocks -->
+              <g fill="url(#hatch)" stroke="#1c1a14" stroke-width="1.5">
+                <rect x="40" y="40" width="120" height="80" />
+                <rect x="190" y="40" width="120" height="80" />
+                <rect x="340" y="40" width="120" height="80" />
+                <rect x="490" y="40" width="80" height="80" />
+                <rect x="40" y="150" width="120" height="80" />
+                <rect x="190" y="150" width="120" height="80" />
+                <rect x="340" y="150" width="120" height="80" />
+                <rect x="490" y="150" width="80" height="80" />
+                <rect x="40" y="260" width="120" height="80" />
+                <rect x="190" y="260" width="120" height="80" />
+                <rect x="340" y="260" width="120" height="80" />
+                <rect x="490" y="260" width="80" height="80" />
+                <rect x="40" y="370" width="120" height="60" />
+                <rect x="190" y="370" width="120" height="60" />
+                <rect x="340" y="370" width="120" height="60" />
+                <rect x="490" y="370" width="80" height="60" />
+              </g>
+              <!-- a park -->
+              <rect
+                x="490"
+                y="260"
+                width="80"
+                height="80"
+                fill="#8aab5c"
+                stroke="#1c1a14"
+                stroke-width="1.5"
+              />
+              <text
+                x="530"
+                y="305"
+                text-anchor="middle"
+                font-family="Gaegu"
+                font-weight="700"
+                font-size="16"
+              >
+                park
+              </text>
+              <!-- route -->
+              <path
+                d="M175 135 L325 135 L475 135 L475 245 L475 355 L325 355 L175 355 L175 245 Z"
+                fill="none"
+                stroke="#1c1a14"
+                stroke-width="9"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M175 135 L325 135 L475 135 L475 245 L475 355 L325 355 L175 355 L175 245 Z"
+                fill="none"
+                stroke="#a8c97a"
+                stroke-width="5"
+                stroke-dasharray="14 9"
+                stroke-linejoin="round"
+              />
+              <!-- arrows -->
+              <g fill="#1c1a14">
+                <path d="M255 128 l14 7 -14 7z" />
+                <path d="M468 190 l7 14 7-14z" />
+                <path d="M405 362 l-14-7 14-7z" />
+                <path d="M182 300 l-7-14-7 14z" />
+              </g>
+              <!-- stops -->
+              <g font-family="Bowlby One" font-size="15" text-anchor="middle">
+                <circle
+                  cx="175"
+                  cy="135"
+                  r="17"
+                  fill="#3f6b3a"
+                  stroke="#1c1a14"
+                  stroke-width="2.5"
+                />
+                <text x="175" y="141" fill="#f6f1e4">★</text>
+                <circle
+                  cx="475"
+                  cy="135"
+                  r="15"
+                  fill="#8ec0f5"
+                  stroke="#1c1a14"
+                  stroke-width="2.5"
+                />
+                <text x="475" y="141">2</text>
+                <circle
+                  cx="475"
+                  cy="355"
+                  r="15"
+                  fill="#8ec0f5"
+                  stroke="#1c1a14"
+                  stroke-width="2.5"
+                />
+                <text x="475" y="361">3</text>
+                <circle
+                  cx="175"
+                  cy="355"
+                  r="15"
+                  fill="#8ec0f5"
+                  stroke="#1c1a14"
+                  stroke-width="2.5"
+                />
+                <text x="175" y="361">4</text>
+              </g>
+              <g
+                font-family="Gaegu"
+                font-weight="700"
+                font-size="20"
+                fill="#1c1a14"
+              >
+                <text x="60" y="30">start: Mr. Nancy's ↓</text>
+              </g>
+              <text
+                x="592"
+                y="452"
+                text-anchor="end"
+                font-family="Space Mono"
+                font-size="10"
+                fill="#1c1a14"
+                opacity=".7"
+              >
+                sketch · not to scale
+              </text>
+            </svg>
+          </div>
+          <div>
+            <ol class="stops">
+              <li>
+                <div>
+                  <b>Meet at Mr. Nancy's</b
+                  ><span>12:00 PM — grab gloves, bags, a grabber</span>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <b>Commercial strip</b
+                  ><span>storefronts, tree pits, bus stops</span>
+                </div>
+              </li>
+              <li>
+                <div><b>Park edge</b><span>the litter-magnet corner</span></div>
+              </li>
+              <li>
+                <div>
+                  <b>Residential blocks</b
+                  ><span>loop back, drop full bags at the curb</span>
+                </div>
+              </li>
+            </ol>
+            <p class="route-note">
+              Rough plan — we go where the trash is.
+              <a
+                href="https://www.google.com/maps/search/Mr.+Nancy's+Ridgewood+NY"
+                >Find Mr. Nancy's on Google Maps ↗</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+    <!-- Buttondown setup: create a free account at buttondown.com, then replace YOUR-BUTTONDOWN-USERNAME below
+     (it's the last part of your newsletter URL, e.g. buttondown.com/rwtcc -> rwtcc). -->
+    <section class="block" id="newsletter">
+      <svg class="sky-clouds" aria-hidden="true" preserveAspectRatio="none">
+        <filter id="newsClouds" x="0" y="0" width="100%" height="100%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency=".005 .011"
+            numOctaves="5"
+            seed="8"
+          />
+          <feColorMatrix
+            values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.4 1.3"
+          />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#newsClouds)" />
+      </svg>
+      <div class="news">
+        <h2>Get the <em>Trash</em><br />Dispatch</h2>
+        <p>
+          one email a month: the next meetup date, the route, and how much junk
+          we hauled. no spam (that'd be ironic).
+        </p>
+        <ul class="perks">
+          <li>📅 meetup dates</li>
+          <li>🗺 the route</li>
+          <li>🐀 stats + photos</li>
+        </ul>
+        <form
+          id="news-form"
+          action="https://buttondown.com/api/emails/embed-subscribe/YOUR-BUTTONDOWN-USERNAME"
+          method="post"
+        >
+          <div>
+            <label for="nl-name">First name</label
+            ><input
+              type="text"
+              id="nl-name"
+              name="metadata__first_name"
+              autocomplete="given-name"
+              placeholder="Rat Fan"
+            />
+          </div>
+          <div>
+            <label for="nl-email">Email</label
+            ><input
+              type="email"
+              id="nl-email"
+              name="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+          <input type="hidden" name="embed" value="1" />
+          <button type="submit">Sign me up</button>
+        </form>
+        <div class="msg" id="news-msg" role="status"></div>
+        <p class="fine">
+          Unsubscribe anytime. We only use your email for club updates.
+        </p>
+        <svg class="rat-mini" viewBox="0 0 220 240" aria-hidden="true">
+          <use href="#rat" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <svg
+        class="footer-hill"
+        viewBox="0 0 1200 60"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0 60 V30 C200 0 400 10 600 28 S1000 50 1200 18 V60Z"
+          fill="#3a2e22"
+        />
+      </svg>
+      <div class="trash-row" aria-hidden="true">
+        <svg><use href="#cap" /></svg><svg><use href="#can" /></svg
+        ><svg><use href="#bottle" /></svg><svg><use href="#cap" /></svg
+        ><svg><use href="#can" /></svg><svg><use href="#bottle" /></svg
+        ><svg><use href="#cap" /></svg>
+      </div>
+      <h2>Come pick up<br /><em>trash</em> with us</h2>
+      <p>no sign-up, no experience. bring a friend, leave the block cleaner.</p>
+      <a class="ig" href="https://www.instagram.com/ridgewoodtrashcleanup/"
+        >Follow @ridgewoodtrashcleanup</a
+      >
+      <small>Ridgewood Trash Cleanup Club · Ridgewood, Queens</small>
+    </footer>
+
+    <script>
+      // count-up for the stat numbers when they scroll into view
+      (function () {
+        var nums = document.querySelectorAll(".num[data-target]");
+        if (
+          !("IntersectionObserver" in window) ||
+          matchMedia("(prefers-reduced-motion: reduce)").matches
+        )
+          return;
+        nums.forEach(function (el) {
+          el.textContent = "0" + (el.dataset.suffix || "");
+        });
+        var io = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (e) {
+              if (!e.isIntersecting) return;
+              var el = e.target,
+                end = +el.dataset.target,
+                suf = el.dataset.suffix || "",
+                t0 = null;
+              function step(t) {
+                if (!t0) t0 = t;
+                var p = Math.min((t - t0) / 1400, 1),
+                  v = Math.round(end * (1 - Math.pow(1 - p, 3)));
+                el.textContent = v.toLocaleString() + suf;
+                if (p < 1) requestAnimationFrame(step);
+              }
+              requestAnimationFrame(step);
+              io.unobserve(el);
+            });
+          },
+          { threshold: 0.4 },
+        );
+        nums.forEach(function (el) {
+          io.observe(el);
+        });
+      })();
+
+      // newsletter: until a Buttondown username is set, show a friendly note instead of submitting
+      (function () {
+        var f = document.getElementById("news-form"),
+          msg = document.getElementById("news-msg");
+        if (!f) return;
+        f.addEventListener("submit", function (e) {
+          if (f.action.indexOf("YOUR-BUTTONDOWN-USERNAME") !== -1) {
+            e.preventDefault();
+            msg.textContent =
+              "thanks! the newsletter isn't hooked up yet — follow @ridgewoodtrashcleanup for now.";
+            msg.classList.add("show");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
